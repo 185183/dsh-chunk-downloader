@@ -1,0 +1,5 @@
+# dsh-chunk-downloader: 多线程 HTTP 分段下载器（始终后台执行，接入 DSH 后台任务面板）
+- insert:
+    - id: chunk-downloader
+      name: dsh-chunk-downloader
+      config: {}

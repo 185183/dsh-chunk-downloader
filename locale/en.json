@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Chunked downloader",
+    "description": "Local HTTP chunked downloader: splits URLs into small HTTP Range chunks and downloads them concurrently, automatically splits slow/failed chunks, supports resume, ordered merge and optional sha256 verification. Always runs in the background and integrates with the DSH jobs panel. Uses system curl; no runtime dependencies."
+  }
+}

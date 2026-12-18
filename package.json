@@ -1,0 +1,53 @@
+{
+  "name": "dsh-chunk-downloader",
+  "version": "0.1.0",
+  "description": "Multi-threaded HTTP Range downloader for DeepSeek Harness: background chunked pool, resume, automatic splitting of slow/failed chunks, optional sha256 check. Uses system curl, no runtime dependencies.",
+  "type": "module",
+  "license": "MIT",
+  "author": "wmcyywq",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/185183/dsh-chunk-downloader.git"
+  },
+  "homepage": "https://github.com/185183/dsh-chunk-downloader#readme",
+  "bugs": {
+    "url": "https://github.com/185183/dsh-chunk-downloader/issues"
+  },
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "download",
+    "downloader",
+    "http-range",
+    "chunked-download",
+    "resume",
+    "multi-threaded"
+  ],
+  "exports": {
+    ".": "./index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=20",
+    "dsh": "^0.3.0-rc.4"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}
